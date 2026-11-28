@@ -1,6 +1,10 @@
-# POST
+# go run 
 ![alt text](img/image-1.png)
+
+# GET
 ![alt text](img/image-2.png)
+
+# POST
 ![alt text](img/image-3.png)
 
 # POST errors 400
